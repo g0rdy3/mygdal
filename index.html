@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Студія манікюру та педикюру Мигдаль у Харкові. Послуги, ціни, онлайн-запис.">
+    <title>Мигдаль - студія манікюру та педикюру</title>
+    <link rel="icon" href="img/icons/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo">
+                <img src="img/icons/logo.svg" alt="Логотип студії" width="40" height="40">
+                <span>Мигдаль</span>
+            </a>
+            <nav class="menu">
+                <ul class="menu-list">
+                    <li><a href="#services">Послуги</a></li>
+                    <li><a href="#calc">Калькулятор</a></li>
+                    <li><a href="#gallery">Наші роботи</a></li>
+                    <li><a href="#about">Про нас</a></li>
+                    <li><a href="#booking">Запис</a></li>
+                    <li><a href="#contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+380991234567" class="header-phone">+38 (099) 123-45-67</a>
+            <button class="burger" type="button" aria-label="Відкрити меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner" id="home">
+            <div class="container banner-inner">
+                <div class="banner-text">
+                    <h1>Студія манікюру та педикюру «Мигдаль»</h1>
+                    <p>Акуратний манікюр, педикюр і покриття гель-лаком у центрі Харкова. Стерильні інструменти, якісні матеріали та майстри з досвідом від 5 років.</p>
+                    <a href="#booking" class="btn">Записатися онлайн</a>
+                    <a href="#services" class="btn btn-light">Ціни на послуги</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="title">Наші послуги</h2>
+                <p class="subtitle">Працюємо з руками і ногами, робимо дизайн будь-якої складності</p>
+                <div class="cards">
+                    <div class="card">
+                        <img src="img/icons/hand.svg" alt="Іконка руки" width="48" height="48">
+                        <h3>Манікюр</h3>
+                        <p>Класичний, апаратний або комбінований манікюр, корекція форми та догляд за кутикулою.</p>
+                    </div>
+                    <div class="card">
+                        <img src="img/icons/foot.svg" alt="Іконка стопи" width="48" height="48">
+                        <h3>Педикюр</h3>
+                        <p>Обробка стоп і нігтів, видалення огрубілої шкіри, покриття лаком або гель-лаком.</p>
+                    </div>
+                    <div class="card">
+                        <img src="img/icons/brush.svg" alt="Іконка лаку" width="48" height="48">
+                        <h3>Покриття і дизайн</h3>
+                        <p>Гель-лак, френч, втирка, малюнки пензлем, стрази. Понад 300 відтінків у палітрі.</p>
+                    </div>
+                    <div class="card">
+                        <img src="img/icons/spa.svg" alt="Іконка догляду" width="48" height="48">
+                        <h3>SPA-догляд</h3>
+                        <p>Парафінотерапія, пілінг і масаж рук та ніг. Шкіра стає м'якою і зволоженою.</p>
+                    </div>
+                </div>
+
+                <h3 class="price-title">Прайс-лист</h3>
+                <div class="table-wrap">
+                    <table class="price">
+                        <thead>
+                            <tr>
+                                <th>Послуга</th>
+                                <th>Час</th>
+                                <th>Ціна, грн</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Манікюр класичний</td><td>45 хв</td><td>350</td></tr>
+                            <tr><td>Манікюр апаратний</td><td>50 хв</td><td>400</td></tr>
+                            <tr><td>Манікюр + покриття гель-лаком</td><td>1 год 30 хв</td><td>600</td></tr>
+                            <tr><td>Зміцнення нігтів гелем</td><td>1 год 45 хв</td><td>750</td></tr>
+                            <tr><td>Нарощування нігтів</td><td>2 год 30 хв</td><td>950</td></tr>
+                            <tr><td>Педикюр класичний</td><td>1 год</td><td>500</td></tr>
+                            <tr><td>Педикюр + покриття гель-лаком</td><td>1 год 40 хв</td><td>750</td></tr>
+                            <tr><td>Зняття покриття</td><td>15 хв</td><td>100</td></tr>
+                            <tr><td>Парафінотерапія для рук</td><td>20 хв</td><td>200</td></tr>
+                            <tr><td>Дизайн (1 ніготь)</td><td>10 хв</td><td>30</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="calc" id="calc">
+            <div class="container">
+                <h2 class="title">Калькулятор вартості</h2>
+                <p class="subtitle">Оберіть послуги, і ми одразу порахуємо орієнтовну ціну</p>
+                <form class="calc-form" id="calcForm">
+                    <div class="calc-col">
+                        <h3>Послуги</h3>
+                        <label><input type="checkbox" name="service" value="Манікюр" data-price="350"> Манікюр класичний - 350 грн</label>
+                        <label><input type="checkbox" name="service" value="Покриття гель-лаком (руки)" data-price="250"> Покриття гель-лаком (руки) - 250 грн</label>
+                        <label><input type="checkbox" name="service" value="Педикюр" data-price="500"> Педикюр класичний - 500 грн</label>
+                        <label><input type="checkbox" name="service" value="Покриття гель-лаком (ноги)" data-price="250"> Покриття гель-лаком (ноги) - 250 грн</label>
+                        <label><input type="checkbox" name="service" value="Зняття покриття" data-price="100"> Зняття старого покриття - 100 грн</label>
+                        <label><input type="checkbox" name="service" value="Парафінотерапія" data-price="200"> Парафінотерапія - 200 грн</label>
+                    </div>
+                    <div class="calc-col">
+                        <h3>Дизайн</h3>
+                        <label for="designCount">Кількість нігтів з дизайном: <b id="designValue">0</b></label>
+                        <input type="range" id="designCount" min="0" max="10" value="0">
+                        <h3>Довжина нігтів</h3>
+                        <label><input type="radio" name="length" value="1" checked> Коротка</label>
+                        <label><input type="radio" name="length" value="1.1"> Середня (+10%)</label>
+                        <label><input type="radio" name="length" value="1.2"> Довга (+20%)</label>
+                        <div class="total">
+                            Разом: <span id="totalPrice">0</span> грн
+                        </div>
+                        <button type="button" class="btn" id="calcToForm">Записатися з цими послугами</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <h2 class="title">Наші роботи</h2>
+                <p class="subtitle">Натисніть на фото, щоб переглянути його більше</p>
+                <div class="gallery-grid">
+                    <img src="img/gallery/work1.webp" alt="Нюдовий манікюр з блискітками" width="700" height="700" loading="lazy">
+                    <img src="img/gallery/work2.webp" alt="Френч з червоною лінією" width="700" height="700" loading="lazy">
+                    <img src="img/gallery/work3.webp" alt="Педикюр френч" width="700" height="700" loading="lazy">
+                    <img src="img/gallery/work4.webp" alt="Бузковий та м'ятний лак" width="700" height="700" loading="lazy">
+                    <img src="img/gallery/work5.webp" alt="Матовий фіолетовий манікюр" width="700" height="700" loading="lazy">
+                    <img src="img/gallery/work6.webp" alt="Класичний червоний манікюр" width="700" height="700" loading="lazy">
+                    <img src="img/gallery/work7.webp" alt="Темно-синій дизайн з малюнком" width="700" height="700" loading="lazy">
+                    <img src="img/gallery/work8.webp" alt="Блакитний дизайн з квіткою" width="700" height="700" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about-inner">
+                <div class="about-text">
+                    <h2 class="title">Про студію</h2>
+                    <p>Студія «Мигдаль» працює з 2019 року. У нас три робочі місця для манікюру і окрема кімната для педикюру з кріслами та ванночками для ніг.</p>
+                    <p>Усі інструменти проходять три етапи обробки: дезінфекцію, очищення та стерилізацію в сухожарі. Пилки і бафи одноразові, кожен клієнт отримує новий набір.</p>
+                    <ul class="masters">
+                        <li><b>Олена</b> - майстер манікюру, стаж 7 років</li>
+                        <li><b>Ірина</b> - майстер педикюру, подолог, стаж 9 років</li>
+                        <li><b>Дарина</b> - nail-дизайн, малюнки та френч, стаж 5 років</li>
+                    </ul>
+                    <div class="about-info">
+                        <div>
+                            <img src="img/icons/clock.svg" alt="Іконка годинника" width="32" height="32">
+                            <p>Пн-Сб: 9:00-20:00<br>Нд: вихідний</p>
+                        </div>
+                        <div>
+                            <img src="img/icons/pin.svg" alt="Іконка адреси" width="32" height="32">
+                            <p>м. Харків,<br>вул. Сумська, 41</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-photos">
+                    <img src="img/salon.webp" alt="Крісла для педикюру в студії" width="800" height="600" loading="lazy">
+                    <img src="img/master.webp" alt="Майстер робить манікюр клієнтці" width="800" height="600" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="booking" id="booking">
+            <div class="container">
+                <h2 class="title">Онлайн-запис</h2>
+                <p class="subtitle">Залиште заявку, адміністратор зателефонує для підтвердження</p>
+                <div class="booking-inner">
+                    <form class="booking-form" id="bookingForm" novalidate>
+                        <div class="form-row">
+                            <label for="name">Ваше ім'я</label>
+                            <input type="text" id="name" name="name" placeholder="Наприклад, Анна">
+                            <span class="error" id="nameError"></span>
+                        </div>
+                        <div class="form-row">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+380XXXXXXXXX">
+                            <span class="error" id="phoneError"></span>
+                        </div>
+                        <div class="form-row">
+                            <label for="service">Послуга</label>
+                            <select id="service" name="service">
+                                <option value="">Оберіть послугу</option>
+                                <option>Манікюр</option>
+                                <option>Манікюр + гель-лак</option>
+                                <option>Педикюр</option>
+                                <option>Педикюр + гель-лак</option>
+                                <option>Нарощування нігтів</option>
+                                <option>Комплекс (манікюр + педикюр)</option>
+                            </select>
+                            <span class="error" id="serviceError"></span>
+                        </div>
+                        <div class="form-row form-half">
+                            <div>
+                                <label for="date">Дата</label>
+                                <input type="date" id="date" name="date">
+                            </div>
+                            <div>
+                                <label for="time">Час</label>
+                                <select id="time" name="time">
+                                    <option>9:00</option>
+                                    <option>10:30</option>
+                                    <option>12:00</option>
+                                    <option>13:30</option>
+                                    <option>15:00</option>
+                                    <option>16:30</option>
+                                    <option>18:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <span class="error" id="dateError"></span>
+                        <div class="form-row">
+                            <label for="comment">Коментар</label>
+                            <textarea id="comment" name="comment" rows="3" placeholder="Побажання до дизайну, майстра тощо"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Записатися</button>
+                        <p class="form-message" id="formMessage"></p>
+                    </form>
+
+                    <div class="weather" id="weather">
+                        <h3>Погода в Харкові на день запису</h3>
+                        <p id="weatherText">Оберіть дату, і тут з'явиться прогноз погоди, щоб ви знали, як одягнутися.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts" id="contacts">
+            <div class="container">
+                <h2 class="title">Контакти</h2>
+                <div class="contacts-grid">
+                    <div class="contact-item">
+                        <img src="img/icons/pin.svg" alt="Іконка адреси" width="32" height="32">
+                        <p>м. Харків, вул. Сумська, 41<br>центр міста, поруч із садом Шевченка</p>
+                    </div>
+                    <div class="contact-item">
+                        <img src="img/icons/phone.svg" alt="Іконка телефону" width="32" height="32">
+                        <p><a href="tel:+380991234567">+38 (099) 123-45-67</a><br>Viber, Telegram</p>
+                    </div>
+                    <div class="contact-item">
+                        <img src="img/icons/mail.svg" alt="Іконка пошти" width="32" height="32">
+                        <p><a href="mailto:hello@mygdal.example">hello@mygdal.example</a><br>відповідаємо протягом дня</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Студія «Мигдаль». Навчальний проєкт, курсова робота з дисципліни «WEB-технології та WEB-дизайн».</p>
+            <p>Фото: Wikimedia Commons (CC0, CC BY, CC BY-SA). Погода: Open-Meteo.com</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal">
+        <button class="modal-close" type="button" aria-label="Закрити">&times;</button>
+        <button class="modal-prev" type="button" aria-label="Попереднє фото">&#10094;</button>
+        <img src="img/gallery/work1.webp" alt="Збільшене фото роботи" id="modalImg">
+        <button class="modal-next" type="button" aria-label="Наступне фото">&#10095;</button>
+    </div>
+
+    <button class="to-top" id="toTop" type="button" aria-label="Нагору">
+        <img src="img/icons/up.svg" alt="" width="24" height="24">
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
