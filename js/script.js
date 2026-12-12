@@ -198,7 +198,6 @@ bookingForm.addEventListener('submit', function (e) {
         const time = document.getElementById('time').value;
         message.textContent = 'Дякуємо, ' + name + '! Ви записані на ' + date.split('-').reverse().join('.') + ' о ' + time + '. Ми зателефонуємо для підтвердження.';
         bookingForm.reset();
-        countPrice();
     } else {
         message.textContent = '';
     }
